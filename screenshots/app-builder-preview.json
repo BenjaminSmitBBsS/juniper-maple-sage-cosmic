@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ecohostay",
+      "hasCanvas": false,
+      "bodyTextLen": 2502,
+      "bodyTextHash": "3960bc05066229849197d5bfc8305348d2e072d1fafaa9f6cdd17c44c25caca3",
+      "bodyTextPrefix": "Ecohostay Fasen NL EN Aanmelden HET GROEIPAD Van vrijwilliger to",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ecohostay",
+      "hasCanvas": false,
+      "bodyTextLen": 2496,
+      "bodyTextHash": "4f31c8bd8039789f605130105edfcdedda40763aeafb4451c35398b179f3a73e",
+      "bodyTextPrefix": "Ecohostay NL EN Aanmelden HET GROEIPAD Van vrijwilliger tot part",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

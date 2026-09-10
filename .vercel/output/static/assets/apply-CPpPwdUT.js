@@ -1,0 +1,1 @@
+import{t as e}from"./phase-page-CeOqH514.js";import{o as t}from"./index-B2lRZaLQ.js";var n=t();function r(){return(0,n.jsx)(e,{id:`work`})}export{r as component};
